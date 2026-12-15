@@ -1,11 +1,11 @@
 {
-  "member_count": 896,
+  "member_count": 892,
   "trucky_stats": {
     "max_revenue": 25040263,
-    "jobs_delivered": 17624,
-    "distance_driven_on_job_km": 14743642.49,
-    "updated_at": "2026-12-15T19:00:31.897Z",
-    "total_earned_money": 27586083723
+    "jobs_delivered": 17630,
+    "distance_driven_on_job_km": 14743989.49,
+    "updated_at": "2026-12-15T20:00:33.206Z",
+    "total_earned_money": 27586100768
   },
   "VTC_Members": 162
 }
